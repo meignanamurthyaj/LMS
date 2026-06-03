@@ -2,11 +2,11 @@
 
 A full-stack web application designed to streamline employee registration and leave request workflows. Built with a high-performance **FastAPI** backend, **SQLAlchemy** for database interactions, and a responsive frontend using plain HTML, CSS, and JavaScript. 
 
-## 🚀 Project Overview
+##  Project Overview
 
 The objective of this project is to provide a unified platform where employees can apply for leave, managers/admins can review and process these requests, and overall leave statistics can be monitored. The system enforces clean architecture with separate modules for database connection, ORM modeling, Pydantic validation, and CRUD operations.
 
-## 🏛️ System Architecture & Data Flow
+##  System Architecture & Data Flow
 
 The following diagram illustrates the functional architecture, showing how the frontend templates communicate with the FastAPI backend and the MySQL database.
 
