@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Leave</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+
+    <nav style="text-align: center; margin-top: 20px; font-size: 18px;">
+        <a href="/">Register</a> | 
+        <a href="/dashboard">Employee Dashboard</a> | 
+        <a href="/leave_page">Apply for Leave</a> | 
+        <a href="/admin">Admin Dashboard</a>
+    </nav>
+
+
+<div class="container">
+
+<h2>Leave Application</h2>
+
+<form id="leaveForm">
+
+<input type="number"
+id="Employee_ID"
+placeholder="Employee ID"
+required>
+
+<input type="text"
+id="Leave_Type"
+placeholder="Leave Type"
+required>
+
+<input type="date"
+id="Start_Date"
+required>
+
+<input type="date"
+id="End_Date"
+required>
+
+<textarea
+id="Reason"
+placeholder="Reason"
+required>
+</textarea>
+
+<button type="submit">
+Apply Leave
+</button>
+
+</form>
+
+<p id="leaveMessage"></p>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

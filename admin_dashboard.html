@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav style="text-align: center; margin-top: 20px; font-size: 18px;">
+        <a href="/">Register</a> | 
+        <a href="/dashboard">Employee Dashboard</a> | 
+        <a href="/leave_page">Apply for Leave</a> | 
+        <a href="/admin">Admin Dashboard</a>
+    </nav>
+
+
+<div class="container">
+
+<h2>Admin Dashboard</h2>
+<div id="statistics" style="display: flex; gap: 15px; margin-bottom: 20px;">
+    <div style="padding: 15px; background: #e0f7fa; border-radius: 5px; flex: 1; text-align: center;">
+        <strong>Total Employees</strong><br><span id="totalEmp" style="font-size: 24px;">0</span>
+    </div>
+    <div style="padding: 15px; background: #e8f5e9; border-radius: 5px; flex: 1; text-align: center;">
+        <strong>Total Leaves</strong><br><span id="totalLeaves" style="font-size: 24px;">0</span>
+    </div>
+    <div style="padding: 15px; background: #fff3e0; border-radius: 5px; flex: 1; text-align: center;">
+        <strong>Pending</strong><br><span id="pendingLeaves" style="font-size: 24px;">0</span>
+    </div>
+    <div style="padding: 15px; background: #e8f5e9; border-radius: 5px; flex: 1; text-align: center;">
+        <strong>Approved</strong><br><span id="approvedLeaves" style="font-size: 24px;">0</span>
+    </div>
+    <div style="padding: 15px; background: #ffebee; border-radius: 5px; flex: 1; text-align: center;">
+        <strong>Rejected</strong><br><span id="rejectedLeaves" style="font-size: 24px;">0</span>
+    </div>
+</div>
+
+
+<button onclick="loadLeaves()">
+Load Leave Requests
+</button>
+
+<table id="leaveTable">
+
+<thead>
+
+<tr>
+<th>Leave ID</th>
+<th>Employee ID</th>
+<th>Type</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

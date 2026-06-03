@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<nav style="text-align: center; margin-top: 20px; font-size: 18px;">
+        <a href="/">Register</a> | 
+        <a href="/dashboard">Employee Dashboard</a> | 
+        <a href="/leave_page">Apply for Leave</a> | 
+        <a href="/admin">Admin Dashboard</a>
+    </nav>
+
+
+<div class="container">
+
+<h2>Employee Registration</h2>
+
+<form id="employeeForm">
+
+<input type="number" id="Employee_ID" placeholder="Employee ID" required>
+
+<input type="text" id="Employee_Name" placeholder="Employee Name" required>
+
+<input type="email" id="Email" placeholder="Email" required>
+
+<input type="text" id="Department" placeholder="Department" required>
+
+<input type="date" id="Joining_Date" required>
+
+<button type="submit">Register Employee</button>
+
+</form>
+
+<p id="message"></p>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

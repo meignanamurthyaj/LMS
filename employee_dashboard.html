@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav style="text-align: center; margin-top: 20px; font-size: 18px;">
+    <a href="/">Register</a> | 
+    <a href="/dashboard">Employee Dashboard</a> | 
+    <a href="/leave_page">Apply for Leave</a> | 
+    <a href="/admin">Admin Dashboard</a>
+</nav>
+
+<div class="container">
+    <h2>Employee Dashboard</h2>
+
+    <button onclick="loadEmployees()">Load Employees</button>
+    <table id="employeeTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h3 style="margin-top: 40px; border-top: 2px solid #ccc; padding-top: 20px;">My Leave History</h3>
+    <div style="margin-bottom: 20px;">
+        <input type="number" id="searchEmpId" placeholder="Enter Your Employee ID" style="width: 250px; display: inline-block;">
+        <button onclick="loadMyLeaves()" style="display: inline-block; width: auto;">Check Leave Status</button>
+    </div>
+
+    <table id="myLeaveTable">
+        <thead>
+            <tr>
+                <th>Leave ID</th>
+                <th>Leave Type</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th>Reason</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
